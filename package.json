@@ -17,6 +17,6 @@
   },
   "dependencies": {
     "logic-solver": "2.0.1",
-    "underscore": "1.13.8"
+    "underscore": "1.13.9"
   }
 }
